@@ -1,4 +1,0 @@
-- [Installation]() 
-- [Cheat Sheet]() 
-- [FAQ]() 
-- [API Reference]()
