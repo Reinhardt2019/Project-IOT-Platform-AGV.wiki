@@ -1,6 +1,6 @@
 [Home][10]
-[Configuration0][20]
-[Snapshots][40]
+[Configuration0][30]
+[Snapshots][100]
 [10]:
-[20]:
-[40]:
+[30]:
+[100]:
