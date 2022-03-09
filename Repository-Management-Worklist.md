@@ -21,7 +21,7 @@
   - the tag version naming rule (xx.xx.xx) should follow the rules as below
     1. Major version (xx) : the big changes in the feature adding and hardware integration
     2. Minor version (xx) : the phase index
-    3. Release (xx) :  the task index
+    3. Release (xx) :  the task index, if the task hasn't been completed but required to be merged due to irresistible factors, adding completion percentage after the release index
 
 #### Customized information update
 
